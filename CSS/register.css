@@ -1,0 +1,146 @@
+.w {
+    width: 1200px;
+    margin: 0px auto;
+}
+
+header {
+    height: 84px;
+    border-bottom: 1px solid #c81523;
+}
+
+.registerarea {
+    height: 522px;
+    border: 1px solid #ccc;
+    margin-top: 20px;
+}
+
+.registerarea h3 {
+    height: 42px;
+    line-height: 42px;
+    border-bottom: 1px solid #ccc;
+    background-color: #ccc;
+    text-align: center;
+
+}
+
+.registerarea h3 div:nth-of-type(1) {
+    float: left;
+    padding-left: 10px;
+    color: #333333;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.registerarea h3 div:nth-of-type(2) {
+    float: right;
+    padding-right: 10px;
+    font-size: 14px;
+    color: #333333;
+    font-weight: 400;
+}
+
+.registerarea h3 div:nth-of-type(2) a {
+    color: #bd3e3d;
+    font-weight: 400;
+}
+
+.registerarea .register_form {
+    width: 600px;
+    margin: 50px auto 0;
+}
+
+.registerarea .register_form label {
+    display: inline-block;
+    width: 88px;
+    text-align: right;
+}
+
+.registerarea .register_form .inp {
+    width: 242px;
+    height: 37px;
+    border: 1px solid #ccc;
+}
+
+.registerarea .register_form .error {
+    color: #c81523;
+}
+
+.registerarea .register_form .error .error_icon {
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: -2px;
+    margin-right: 2px;
+    width: 20px;
+    height: 20px;
+    background: url(../images/error.png) center no-repeat;
+}
+
+.registerarea .register_form .success {
+    color: green;
+}
+
+.registerarea .register_form .success .success_icon {
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: -2px;
+    margin-right: 2px;
+    width: 20px;
+    height: 20px;
+    background: url(../images/success.png) center no-repeat;
+}
+
+.registerarea .register_form  li {
+    margin-bottom: 20px;
+}
+
+.registerarea .register_form .safe {
+    margin-left: 170px;
+    color: #c0c0c0;
+}
+
+.registerarea .register_form .safe em {
+    padding-left: 11px;
+    padding-right: 11px;
+    margin-left: 1px;
+    margin-right: 1px;
+    color: #fff;
+}
+
+.registerarea .register_form .safe em:nth-of-type(1) {
+    background-color: #d03b16;
+    margin-left: 9px;
+}
+
+.registerarea .register_form .safe em:nth-of-type(2) {
+    background-color: #66be42;
+}
+
+.registerarea .register_form .safe em:nth-of-type(3) {
+    background-color: #ec9e00;
+}
+
+.registerarea .register_form .agree {
+    margin-left: 88px;
+}
+
+.registerarea .register_form .agree input {
+    vertical-align: middle;
+    margin-right: 15px;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #9e9e9e;
+}
+
+.registerarea .register_form .agree a {
+    color: #58a2ed;
+}
+
+.registerarea .register_form .submit input {
+    width: 200px;
+    height: 34px;
+    margin-left: 98px;
+    margin-top: 30px;
+    background-color: #d03b16;
+    color: #fff;
+    font-size: 14px;
+}

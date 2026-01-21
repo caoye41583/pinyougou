@@ -1,0 +1,333 @@
+.main {
+    width: 980px;
+    height: 463px;
+    margin-left: 220px;
+    /* background-color: pink; */
+}
+/*  */
+.main .focus {
+    float: left;
+    width: 721px;
+    height: 463px;
+    background: url("../upload/focus.png") no-repeat center;
+    background-size: cover;
+}
+
+.main .newsflash {
+    float: right;
+    width: 250px;
+    height: 463px;
+}
+
+.newsflash .news {
+    height: 165px;
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+
+}
+
+.newsflash .lifeservice {
+    overflow: hidden;
+    height: 209px;
+    background-color: #ffffff;
+    /* 上边框0，其余边框1px */
+    border: 1px solid #e5e5e5;
+    border-top: 0;
+
+}
+
+.newsflash .bargain {
+    margin-top: 9px;
+    height: 80px;
+    background: url("../upload/bargin.png") no-repeat center;
+    background-size: cover;
+}
+
+.news .news-hd {
+    height: 33px;
+    padding-left: 16px;
+    padding-right: 16px;
+    line-height: 33px;
+    font-size: 14px;
+    /* 下边框为点线 */
+    border-bottom: 1px dotted #e5e5e5;
+}
+
+
+.news-hd h5 {
+    float: left;
+}
+
+.news-hd a {
+    float: right;
+}
+
+.news-hd a:after {
+    content: "\e920";
+    font-family: "icomoon";
+}
+
+.news-bd {
+    margin-top: 5px;
+}
+.news-bd ul li {
+    overflow: hidden;
+    height: 24px;
+    line-height: 24px;
+    padding-left: 16px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.newsflash .lifeservice ul {
+    width: 252px;
+}
+
+.newsflash .lifeservice ul li {
+    float: left;
+    width: 63px;
+    height: 71px;
+    border-right: 1px solid #e5e5e5;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: center;
+}
+
+.newsflash .lifeservice ul li i {
+    display: inline-block;
+    margin-top: 13px;
+    width: 25px;
+    height: 25px;
+    background-color: aqua;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(1) i {
+    background: url(../images/icons.png) no-repeat -17px -16px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(2) i {
+    background: url(../images/icons.png) no-repeat -77px -16px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(3) i {
+    background: url(../images/icons.png) no-repeat -140px -16px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(4) i {
+    background: url(../images/icons.png) no-repeat -206px -16px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(5) i {
+    background: url(../images/icons.png) no-repeat -17px -87px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(6) i{
+    background: url(../images/icons.png) no-repeat -77px -87px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(7) i{
+    background: url(../images/icons.png) no-repeat -140px -87px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(8) i{
+    background: url(../images/icons.png) no-repeat -206px -87px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(9) i{
+    background: url(../images/icons.png) no-repeat -17px -158px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(10) i{
+    background: url(../images/icons.png) no-repeat -77px -158px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-of-type(11) i{
+    background: url(../images/icons.png) no-repeat -140px -158px;
+    overflow: hidden;
+}
+
+.newsflash .lifeservice ul li:nth-child(12) i{
+    background: url(../images/icons.png) no-repeat -206px -158px;
+    overflow: hidden;
+}
+
+.recom {
+    height: 163px;
+    margin-top: 11px;
+    background-color: #ebebeb;
+}
+
+.recom .recom_hd{
+    float: left;
+    width: 205px;
+    height: 163px;
+    background: url(../images/recom.png) no-repeat center;
+    background-size: cover;
+}
+
+.recom .recom_bd ul li{
+    position: relative;
+    float: left;
+
+
+}
+
+.recom .recom_bd ul li:after {
+    content : "";
+    position: absolute;
+    top: 10px;
+    right: 3px;
+    width: 1px;
+    height: 145px;
+    background-color: #dddddd;
+}
+
+.recom .recom_bd ul li:nth-of-type(4):after {
+    content : "";
+    display: none;
+}
+
+.jiadian .box_hd {
+    margin-top: 10px;
+    height: 30px;
+    border-bottom: 2px solid #b72e2d;
+}
+
+.box_hd h3 {
+    float: left;
+    font-size: 18px;
+    color:#b72e2d;
+    line-height: 30px;
+    font-weight: 400;
+}
+
+.box_hd .tab-list {
+    float: right;
+}
+
+.box_hd .tab-list ul li {
+    position: relative;
+    float: left;
+    line-height: 30px;
+}
+
+.box_hd .tab-list ul li a {
+    padding-left: 16px;
+    padding-right: 16px;
+    font-size: 12px;
+}
+
+.box_hd .tab-list ul li::after {
+    position: absolute;
+    margin-top: 10px;
+    content: "";
+    display: inline-block;
+    width: 1px;
+    height: 12px;
+    background-color: #b72e2d;
+}
+
+.box_hd .tab-list ul li:last-of-type::after {
+    content: "";
+    display: none;
+}
+
+.box_hd .tab-list ul li:last-of-type a {
+    padding-right: 0;
+}
+
+.box_hd .tab-list ul li:first-of-type a {
+    padding-left: 0;
+}
+.box_hd .tab-list ul li:first-of-type a {
+    color: #b72e2d;
+}
+
+.jiadian .box_bd {
+    height: 360px;
+}
+
+
+
+.tab-list-item1>div {
+    float: left;
+}
+
+.tab-list-item1>div:first-of-type {
+    width: 210px;
+    height: 360px;
+}
+
+.tab-list-item1>div:nth-of-type(2) {
+    width: 329px;
+    height: 360px;
+    background-color: #b6d5d7;
+}
+
+.tab-list-item1>div:nth-of-type(3) {
+    width: 220px;
+    height: 360px;
+    background-color: #b9bdda;
+    border-right: 1px solid #ededed;
+}
+
+.tab-list-item1>div:nth-of-type(4) {
+    width: 221px;
+    height: 360px;
+    background-color: #b72e2d;
+    border-right: 1px solid #ededed;
+}
+
+.tab-list-item1>div:nth-of-type(5) {
+    width: 220px;
+    height: 360px;
+    background-color: #ebebeb;
+    border-right: 1px solid #ededed;
+}
+
+
+.tab-list-item1 .upper1 ul li:nth-of-type(odd) a {
+    float: left;
+    height: 33px;
+    margin-left: 13px;
+    margin-right: 12px;
+}
+
+.tab-list-item1 .upper1 ul li:nth-of-type(even) a {
+    float: right;
+    height: 33px;
+    margin-right: 13px;
+}
+
+.tab-list-item1 .upper1 ul li a {
+    display: inline-block;
+    width: 86px;
+    height: 32px;
+    padding-left: 13px;
+    padding-right: 13px;
+    margin-top: 11px;
+    text-align: center;
+    border-bottom: 1px solid #ededed;
+}
+
+
+.tab-list-item1 .lower1 {
+    width: 100%;
+    height: 230px;
+    background-color: #ffffff;
+}
+
+.tab-list-item1 .lower1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
